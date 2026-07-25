@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pushpendra Kumar Patel | Python Developer</title>
+
+    <meta name="description"
+        content="Official Portfolio of Pushpendra Kumar Patel | Python Developer | B.Tech IT Student">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="bg-animation">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<header>
+
+    <a href="#" class="logo">
+        Pushpendra
+    </a>
+
+    <i class="fa-solid fa-bars" id="menu-icon"></i>
+
+    <nav class="navbar">
+
+        <a href="#home">Home</a>
+
+        <a href="#about">About</a>
+
+        <a href="#education">Education</a>
+
+        <a href="#skills">Skills</a>
+
+        <a href="#projects">Projects</a>
+
+        <a href="#certificate">Certificates</a>
+
+        <a href="#contact">Contact</a>
+
+    </nav>
+
+</header>
+
+<section class="home" id="home">
+
+<div class="home-content">
+
+<h3>Hello, I'm</h3>
+
+<h1>Pushpendra Kumar Patel</h1>
+
+<h2>
+<span class="typing-text">
+Python Developer
+</span>
+</h2>
+
+<p>
+
+B.Tech Information Technology student at
+Indore Institute of Science and Technology,
+affiliated with RGPV.
+
+Passionate about Python programming,
+problem solving and continuous learning.
+
+</p>
+
+<div class="social-icons">
+
+<a href="mailto:pushpendrap1080@gmail.com">
+<i class="fa-solid fa-envelope"></i>
+</a>
+
+<a href="https://www.linkedin.com/in/pushpendra-kumar-patel-a029313a4"
+target="_blank">
+
+<i class="fa-brands fa-linkedin"></i>
+
+</a>
+
+</div>
+
+<a href="#contact" class="btn">
+Contact Me
+</a>
+
+</div>
+
+<div class="home-image">
+
+<div class="circle">
+
+<h1>PK</h1>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="about" id="about">
+
+<h2 class="heading">
+About <span>Me</span>
+</h2>
+
+<div class="about-box">
+
+<p>
+
+I am currently pursuing B.Tech in Information Technology from
+Indore Institute of Science and Technology.
+
+I enjoy learning Python and continuously improving my coding
+skills. My goal is to become a professional Python Developer
+and build useful software that solves real-world problems.
+
+</p>
+
+</div>
+
+</section>
+<section class="education" id="education">
+
+    <h2 class="heading">Education</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-box">
+
+            <span>2024 - 2028</span>
+
+            <h3>B.Tech Information Technology</h3>
+
+            <p>
+                Indore Institute of Science and Technology
+            </p>
+
+            <p>
+                Affiliated to RGPV University
+            </p>
+
+            <p>
+                Currently in 2nd Year, 4th Semester
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="skills" id="skills">
+
+    <h2 class="heading">
+        My Skills
+    </h2>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <i class="fa-solid fa-c"></i>
+            <h3>C</h3>
+            <p>Basic Programming</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-solid fa-code"></i>
+            <h3>C++</h3>
+            <p>Basic OOP</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-brands fa-python"></i>
+            <h3>Python</h3>
+            <p>Learning Python</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fa-brands fa-html5"></i>
+            <h3>HTML</h3>
+            <p>Responsive Web Pages</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PROJECTS (loaded from Firestore, with a static fallback)
+========================= -->
+
+<section class="projects" id="projects">
+
+    <h2 class="heading">
+        Projects
+    </h2>
+
+    <div class="project-grid" id="projects-container">
+
+        <!-- Filled in by script.js from Firestore.
+             If Firestore has no data yet (or fails to load),
+             this fallback card stays visible. -->
+
+        <div class="project-card" id="projects-fallback">
+
+            <h3>Projects Coming Soon...</h3>
+
+            <p>
+                I am currently learning and building practical
+                Python and Web Development projects.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CERTIFICATES (loaded from Firestore, with a static fallback)
+========================= -->
+
+<section class="certificate" id="certificate">
+
+    <h2 class="heading">
+        Certificates
+    </h2>
+
+    <div class="certificate-grid" id="certificates-container">
+
+        <div class="certificate-card" id="certificates-fallback">
+
+            <h3>
+                MATLAB Workshop Certificate
+            </h3>
+
+            <p>
+                Click below to view certificate.
+            </p>
+
+            <a href="MATLAB-Certificate.pdf"
+               target="_blank"
+               class="btn">
+
+                View Certificate
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     CONTACT (form now writes to Firestore)
+========================= -->
+
+<section class="contact" id="contact">
+
+    <h2 class="heading">
+        Contact Me
+    </h2>
+
+    <div class="contact-wrapper">
+
+        <div class="contact-box">
+
+            <p>
+
+                <strong>Email :</strong>
+
+                <br>
+
+                <a href="mailto:pushpendrap1080@gmail.com">
+
+                    pushpendrap1080@gmail.com
+
+                </a>
+
+            </p>
+
+            <br>
+
+            <p>
+
+                <strong>LinkedIn :</strong>
+
+                <br>
+
+                <a href="https://www.linkedin.com/in/pushpendra-kumar-patel-a029313a4"
+                   target="_blank">
+
+                    Visit My LinkedIn Profile
+
+                </a>
+
+            </p>
+
+        </div>
+
+        <form class="contact-form" id="contact-form">
+
+            <h3>Send Me a Message</h3>
+
+            <input type="text" id="cf-name" placeholder="Your Name" required>
+
+            <input type="email" id="cf-email" placeholder="Your Email" required>
+
+            <textarea id="cf-message" rows="5" placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="btn" id="cf-submit">Send Message</button>
+
+            <p id="cf-status"></p>
+
+        </form>
+
+    </div>
+
+</section>
+<!-- Scroll To Top Button -->
+
+<button id="scrollTopBtn" title="Go to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+
+<!-- Footer -->
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <h2>Pushpendra Kumar Patel</h2>
+
+        <p>
+            Python Developer | B.Tech IT Student
+        </p>
+
+        <div class="footer-social">
+
+            <a href="mailto:pushpendrap1080@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/pushpendra-kumar-patel-a029313a4"
+               target="_blank">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 Pushpendra Kumar Patel. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- Firebase (only these two lines depend on your own project's keys —
+     see firebase-config.js) -->
+
+<script type="module" src="firebase-config.js"></script>
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
